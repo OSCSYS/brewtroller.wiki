@@ -89,7 +89,7 @@ stating "Configuration Not Found" followed by a menu with two choices:
 Initialize EEPROM, Cancel. You should select Initialize EEPROM to erase
 any previous settings and force default values.
 
-== Configuring BrewTroller in System Setup ==
+== System Setup ==
 The BrewTroller firmware must be configured for your specific brewing
 system once it has been loaded to the target device.
 
@@ -97,13 +97,35 @@ Navigate to and lock the Home Screen. Click the encoder to launch the
 Main Menu. Select System Setup.
 
 === System Settings ===
+
+==== Boil Temp ====
+When the Boil Kettle output uses PWM this setting defines the temperature at which the Auto Boil logic should switch from full power to Boil Power.
+
+==== Boil Power ====
+When the Boil Kettle output uses PWM this setting defines the power level needed to hold the boil once the boil temperature has been reached if Auto Boil logic is used.
+
+==== Evaporation Rate ====
+This setting exposes the calculation factor used to determine the amount of liquor lost to evaporation during the boil. This is used to calculate recipe volumes.
+
+==== Grain Displacement ====
+This setting exposes the calculation factor used to determine the amount of volume grain will consume in the mash tun. This is used by the user interface to detect capacity issues with recipes.
+
+==== Grain Liquor Loss ====
+This setting exposes the calculation factor used to determine the amount of liquor lost to grain absorption. This is used to calculate recipe volumes.
 === Temperature Sensors ===
+
 === Outputs ===
+
 === Volume/Capacity ===
+
 === Step Automation ===
+
 === Triggers ===
+
 === RGB Setup ===
+
 === Display ===
 This menu is used to adjust LCD brightness and contrast.
+
 === Initialize EEPROM ===
 Use this option to erase all settings and reset to initial values.
