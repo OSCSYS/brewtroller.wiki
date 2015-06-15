@@ -1,4 +1,4 @@
-= Manual
+= BrewTroller User Manual
 :toc:
 :toc-placement: preamble
 
