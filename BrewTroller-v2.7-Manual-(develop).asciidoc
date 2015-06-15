@@ -139,6 +139,7 @@ _Note: It is recommended to attach a single sensor to the bus and assign its fun
 
 === Outputs ===
 
+
 === Volume/Capacity ===
 
 === Step Automation ===
