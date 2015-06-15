@@ -1,4 +1,4 @@
-= BrewTroller v2.7 Manual
+= BrewTroller v2.7 Manual =
 :toc:
 :toc-placement: preamble
 
@@ -6,16 +6,11 @@ This is intended to be the BrewTroller manual for the most recent
 develop branch of the github.com/oscsys/brewtroller repo. This is a
 living document that updates as features are added.
 
-[[obtaining-the-firmware]]
-Obtaining the Firmware
-----------------------
-
+== Obtaining the Firmware ==
 The latest develop branch of this repository is available here:
 https://github.com/OSCSYS/brewtroller/archive/develop.zip
 
-[[configuring-the-firmware-source-code]]
-Configuring the Firmware Source Code
-------------------------------------
+== Configuring the Firmware Source Code ==
 
 [[hardware-profile-configuration]]
 Hardware Profile Configuration
