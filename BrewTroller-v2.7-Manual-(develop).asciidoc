@@ -96,9 +96,9 @@ The custom IDE is available for both Windows and Mac systems: *
 https://github.com/OSCSYS/BTArduino-Win/archive/master.zip *
 https://github.com/OSCSYS/BTArduino-Mac/archive/master.zip
 
-[[upload-proceedure]]
-Upload Proceedure
-~~~~~~~~~~~~~~~~~
+[[upload-procedure]]
+Upload Procedure
+~~~~~~~~~~~~~~~~
 
 * Make sure the target device is connected via USB to the system being
 used to upload the firmware.
@@ -107,8 +107,6 @@ used to upload the firmware.
 * Select the appropriate serial port for your target device from the
 Tools-Serial Port menu
 * Click the upload button -> or select Upload from the File menu
-
-
 
 [[configuration-not-found]]
 Configuration Not Found
