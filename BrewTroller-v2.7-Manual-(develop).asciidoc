@@ -64,6 +64,7 @@ microcontroller used by BrewTroller/OpenTroller devices and also
 includes libraries not included with Arduino that BrewTroller requires.
 
 The custom IDE is available for both Windows and Mac systems: 
+
 * https://github.com/OSCSYS/BTArduino-Win/archive/master.zip
 * https://github.com/OSCSYS/BTArduino-Mac/archive/master.zip
 
@@ -127,6 +128,7 @@ This menu is used to assign specific temperature sensors to vessels/functions. U
 * AUX 3: User-defined sensor displayed on AUX screen
 
 Click the encoder for access to the following menu options:
+
 * Scan Bus: Scan the 1-Wire bus for an attached sensor that has not been previously assigned to a function
 * Delete Address: Clear the assigned sensor address
 * Clone Address: Copy the address from another vessel/function allowing a single sensor to be used for multiple functions
