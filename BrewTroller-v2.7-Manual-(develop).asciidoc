@@ -115,6 +115,7 @@ This setting exposes the calculation factor used to determine the amount of liqu
 
 === Temperature Sensors ===
 This menu is used to assign specific temperature sensors to vessels/functions. Use the encoder to navigate between the available sensor functions:
+
 * HLT: Hot Liquor Tank
 * Mash: Mash Tun
 * Kettle: Boil Kettle
