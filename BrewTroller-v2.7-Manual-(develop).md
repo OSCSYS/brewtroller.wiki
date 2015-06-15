@@ -44,5 +44,23 @@ The custom IDE is available for both Windows and Mac systems:
 # Configuring BrewTroller in System Setup
 The BrewTroller firmware must be configured for your specific brewing system once it has been loaded to the target device.
 
-## Missing Config
-When you first upload the BrewTroller firmware you may receive a message stating "Missing Config".
+## Configuration Not Found
+When you first upload the BrewTroller firmware you may receive a message stating "Configuration Not Found" followed by a menu with two choices: Initialize EEPROM, Cancel. You should select Initialize EEPROM to erase any previous settings and force default values.
+
+## User Interface Overview
+BrewTroller boots to the Home Screen displaying the firmware version. An unlock icon in the upper right corner of the screen indicates that the user interface (UI) is unlocked and the encoder can be used to switch between logical screens. Clicking the encoder will lock the user interface on the active screen causing the encoder input to be sent to the screen. A click held for one second or longer will unlock the user interface.
+
+## System Setup
+Navigate to and lock the Home Screen. Click the encoder to launch the Main Menu. Select System Setup.
+
+### System Settings
+### Temperature Sensors
+### Outputs
+### Volume/Capacity
+### Step Automation
+### Triggers
+### RGB Setup
+### Display
+This menu is used to adjust LCD brightness and contrast.
+### Initialize EEPROM
+Use this option to erase all settings and reset to initial values.
