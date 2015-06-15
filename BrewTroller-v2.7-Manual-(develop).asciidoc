@@ -108,12 +108,7 @@ used to upload the firmware.
 Tools-Serial Port menu
 * Click the upload button -> or select Upload from the File menu
 
-[[configuring-brewtroller-in-system-setup]]
-Configuring BrewTroller in System Setup
----------------------------------------
 
-The BrewTroller firmware must be configured for your specific brewing
-system once it has been loaded to the target device.
 
 [[configuration-not-found]]
 Configuration Not Found
@@ -136,45 +131,52 @@ interface on the active screen causing the encoder input to be sent to
 the screen. A click held for one second or longer will unlock the user
 interface.
 
-[[system-setup]]
-System Setup
-~~~~~~~~~~~~
+[[configuring-brewtroller-in-system-setup]]
+Configuring BrewTroller in System Setup
+---------------------------------------
+
+The BrewTroller firmware must be configured for your specific brewing
+system once it has been loaded to the target device.
 
 Navigate to and lock the Home Screen. Click the encoder to launch the
 Main Menu. Select System Setup.
 
 [[system-settings]]
 System Settings
-^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~
 
 [[temperature-sensors]]
 Temperature Sensors
-^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~
 
 [[outputs]]
 Outputs
-^^^^^^^
+~~~~~~~
 
 [[volumecapacity]]
 Volume/Capacity
-^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~
 
 [[step-automation]]
 Step Automation
-^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~
 
 [[triggers]]
 Triggers
-^^^^^^^^
+~~~~~~~~
 
 [[rgb-setup]]
 RGB Setup
-^^^^^^^^^
+~~~~~~~~~
 
 [[display]]
 Display
-^^^^^^^
+~~~~~~~
 
-This menu is used to adjust LCD brightness and contrast. ### Initialize
-EEPROM Use this option to erase all settings and reset to initial
-values.
+This menu is used to adjust LCD brightness and contrast.
+
+[[initialize-eeprom]]
+Initialize EEPROM
+~~~~~~~~~~~~~~~~~
+
+Use this option to erase all settings and reset to initial values.
