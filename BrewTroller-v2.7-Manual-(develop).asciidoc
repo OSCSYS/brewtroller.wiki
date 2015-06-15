@@ -112,7 +112,27 @@ This setting exposes the calculation factor used to determine the amount of volu
 
 ==== Grain Liquor Loss ====
 This setting exposes the calculation factor used to determine the amount of liquor lost to grain absorption. This is used to calculate recipe volumes.
+
 === Temperature Sensors ===
+This menu is used to assign specific temperature sensors to vessels/functions. Use the encoder to navigate between the available sensor functions:
+* HLT: Hot Liquor Tank
+* Mash: Mash Tun
+* Kettle: Boil Kettle
+* H2O In: Water input temperature displayed on Chill screen
+* H2O Out: Water output temperature displayed on Chill screen 
+* Wort Out: Wort output temperature displayed on Chill screen (typically used with counterflow chiller)
+* AUX 1: User-defined sensor displayed on AUX screen
+* AUX 2: User-defined sensor displayed on AUX screen
+* AUX 3: User-defined sensor displayed on AUX screen
+
+Click the encoder for access to the following menu options:
+* Scan Bus: Scan the 1-Wire bus for an attached sensor that has not been previously assigned to a function
+* Delete Address: Clear the assigned sensor address
+* Clone Address: Copy the address from another vessel/function allowing a single sensor to be used for multiple functions
+* Cancel: Return to vessel/function selection
+* Exit: Exit Temperature Sensor menu
+
+_Note: It is recommended to attach a single sensor to the bus and assign its function. Then add a second sensor and assign it's function. Repeat until all sensors have been detected and assigned. If multiple unassigned sensors are connected to the bus it will be more difficult to determine which sensor was found during a scan._
 
 === Outputs ===
 
