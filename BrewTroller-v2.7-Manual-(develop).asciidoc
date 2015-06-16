@@ -141,25 +141,38 @@ _Note: It is recommended to attach a single sensor to the bus and assign its fun
 === Vessel Settings ===
 This menu provides access to vessel specific settings including heat output and volume/capacity settings. In addition, this menu exposes a Bubbler sub-menu that provides configuration for the intermittent bubbler system.
 
-Vessel Settings:
+==== PWM ====
+The optional output to be used for Pulse Width Modulation (PWM) heat output. PWM is used to pulse an output for a percentage of time. This is typically used with electric heating elements and provide variable output power from 0-100% instead of simply on or off.
+==== PWM Period ====
+When a PWM output has been configured this controls the length of time that represents the entire PWM period including the percentage of time the output is active and the remaining inactive time. 
+==== PWM Res ====
+This is used to control the number of increments available within the PWM period. For example, with the a PWM period of 1.0s and a PWM resolution of 120 the output time will increase in increments of 8.3ms. This is helpful to align the PWM output with the source AC power frequency. When using a resolution of 120 with 60Hz power each increment represents half of an AC cycle. For manual control of the boil kettle it may be helpful to use a smaller resolution of 60 or 30 so that fewer increments are required to adjust power output.
+==== P Gain, I Gain and D Gain ====
+The PWM output level is controlled by the PID algorithm. PID combines three different calculations to determine the output level: Proportional (P) represents current error, Integral (I) represents past error and Derivative (D) represents predicted error. The Gain settings allow these three calculations to be weighted.
+==== PID Limit ====
+This sets the output percentage resulting from the PID algorithm. The default value of 100 does not impose a limit.
+==== Hysteresis ====
+This setting is used to control when the Vessel Heat output profile is enabled. This heat control is completely independent of the optional PWM logic controlled in the previously described settings. Hysteresis is used to avoid rapid switching between Vessel Heat and Vessel Idle output profiles. A value of 1.0 degree caused the Heat profile to be enabled if the current temperature is 1.0 degrees or more below the setpoint. The Heat profile will remain on until the setpoint is reached.
+==== Volume Sensor ====
+This indicates the analog input to be used for volume measurement, if any. 
+==== Capacity ====
+This indicates the maximum capacity of the vessel and is used to validate program recipe settings.
+==== Dead Space ====
+This represents the amount of liquid trapped in the volume and is included in the various recipe volume calculations.
+==== Volume Calibration ====
+This sub-menu allows creation of mappings between analog sensor values and specific volumes. BrewTroller will use the two closest calibration points to estimate volume in a vessel. When selecting an OPEN slot you will be prompted to input the volume currently in the vessel. After a series of readings the following options are presented:
 
-* PWM: The optional output to be used for Pulse Width Modulation (PWM) heat output. PWM is used to pulse an output for a percentage of time. This is typically used with electric heating elements and provide variable output power from 0-100% instead of simply on or off.
-* PWM Period: When a PWM output has been configured this controls the length of time that represents the entire PWM period including the percentage of time the output is active and the remaining inactive time. 
-* PWM Res: This is used to control the number of increments available within the PWM period. For example, with the a PWM period of 1.0s and a PWM resolution of 120 the output time will increase in increments of 8.3ms. This is helpful to align the PWM output with the source AC power frequency. When using a resolution of 120 with 60Hz power each increment represents half of an AC cycle. For manual control of the boil kettle it may be helpful to use a smaller resolution of 60 or 30 so that fewer increments are required to adjust power output.
-* P Gain, I Gain and D Gain: The PWM output level is controlled by the PID algorithm. PID combines three different calculations to determine the output level: Proportional (P) represents current error, Integral (I) represents past error and Derivative (D) represents predicted error. The Gain settings allow these three calculations to be weighted.
-* PID Limit: This sets the output percentage resulting from the PID algorithm. The default value of 100 does not impose a limit.
-* Hysteresis: This setting is used to control when the Vessel Heat output profile is enabled. This heat control is completely independent of the optional PWM logic controlled in the previously described settings. Hysteresis is used to avoid rapid switching between Vessel Heat and Vessel Idle output profiles. A value of 1.0 degree caused the Heat profile to be enabled if the current temperature is 1.0 degrees or more below the setpoint. The Heat profile will remain on until the setpoint is reached.
-* Volume Sensor: This indicates the analog input to be used for volume measurement, if any. 
-* Capacity: This indicates the maximum capacity of the vessel and is used to validate program recipe settings.
-* Dead space: This represents the amount of liquid trapped in the volume and is included in the various recipe volume calculations.
-* Volume Calibration: This sub-menu allows creation of mappings between analog sensor values and specific volumes. BrewTroller will use the two closest calibration points to estimate volume in a vessel. When selecting an OPEN slot you will be prompted to input the volume currently in the vessel. After a series of readings the following options are presented:
-** Update (Old Value) to (New Value): This will update the calibration with the newly read analog value
-** Manual Entry: This will allow you to manually enter an analog value to map to the volume. 
+* Update (Old Value) to (New Value): This will update the calibration with the newly read analog value
+* Manual Entry: This will allow you to manually enter an analog value to map to the volume. 
+* Delete: Deletes the calibration volume and value.
+
 _Tip: Due to the location of your pressure port on your vessel you may not be able to read values below a certain volume. You can manually create a calibration at 0.0 Gal/l using a manual entry of one less than your lowest actual calibration. For example, if your lowest possible reading is 1.00 Gal with a value of 40, create a calibration of 0.00 Gal with a value of 39. This will result in any read value under 1.0 Gal to be shown as 0.0 Gal._
-** Delete: Deletes the calibration volume and value.
-* Clone Settings: This option will copy all vessel settings from another vessel. This is useful if you are using a vessel for multiple purposes (HLT as Kettle, or Mash as Kettle, etc.)
 
-Bubbler Settings: The intermittent bubbler system will periodically activate an output to run one or more air pumps connected to your pressure sensor plumbing. While the pump is active and for a configurable delay period thereafter volume readings will not be taken. 
+==== Clone Settings ====
+This option will copy all vessel settings from another vessel. This is useful if you are using a vessel for multiple purposes (HLT as Kettle, or Mash as Kettle, etc.)
+
+==== Bubbler Settings ====
+The intermittent bubbler system will periodically activate an output to run one or more air pumps connected to your pressure sensor plumbing. While the pump is active and for a configurable delay period thereafter volume readings will not be taken. 
 
 * Output: The output the air pump(s) is connected to.
 * Interval: How often the output is activated.
