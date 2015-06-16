@@ -138,6 +138,28 @@ Click the encoder for access to the following menu options:
 _Note: It is recommended to attach a single sensor to the bus and assign its function. Then add a second sensor and assign it's function. Repeat until all sensors have been detected and assigned. If multiple unassigned sensors are connected to the bus it will be more difficult to determine which sensor was found during a scan._
 
 === Vessel Settings ===
+This menu provides access to vessel specific settings including heat output and volume/capacity settings. In addition, this menu exposes a Bubbler sub-menu that provides configuration for the intermittent bubbler system.
+
+Vessel Settings:
+
+* PWM: The optional output to be used for Pulse Width Modulation (PWM) heat output. PWM is used to pulse an output for a percentage of time. This is typically used with electric heating elements and provide variable output power from 0-100% instead of simply on or off.
+* PWM Period: When a PWM output has been configured this controls the length of time that represents the entire PWM period including the percentage of time the output is active and the remaining inactive time. 
+* PWM Res: This is used to control the number of increments available within the PWM period. For example, with the a PWM period of 1.0s and a PWM resolution of 120 the output time will increase in increments of 8.3ms. This is helpful to align the PWM output with the source AC power frequency. When using a resolution of 120 with 60Hz power each increment represents half of an AC cycle. For manual control of the boil kettle it may be helpful to use a smaller resolution of 60 or 30 so that fewer increments are required to adjust power output.
+* P Gain, I Gain and D Gain: The PWM output level is controlled by the PID algorithm. PID combines three different calculations to determine the output level: Proportional (P) represents current error, Integral (I) represents past error and Derivative (D) represents predicted error. The Gain settings allow these three calculations to be weighted.
+* PID Limit: This sets the output percentage resulting from the PID algorithm. The default value of 100 does not impose a limit.
+* Hysteresis: This setting is used to control when the Vessel Heat output profile is enabled. This heat control is completely independent of the optional PWM logic controlled in the previously described settings. Hysteresis is used to avoid rapid switching between Vessel Heat and Vessel Idle output profiles. A value of 1.0 degree caused the Heat profile to be enabled if the current temperature is 1.0 degrees or more below the setpoint. The Heat profile will remain on until the setpoint is reached.
+* Volume Sensor: This indicates the analog input to be used for volume measurement, if any. 
+* Capacity: This indicates the maximum capacity of the vessel and is used to validate program recipe settings.
+* Dead space: 
+* Volume Calibration
+* Clone Settings
+
+Bubbler Settings:
+
+* Output
+* Interval
+* Duration
+* Delay
 
 === Output Profiles ===
 
