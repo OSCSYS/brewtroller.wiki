@@ -189,6 +189,26 @@ The intermittent bubbler system will periodically activate an output to run one 
 * Delay: How long to continue delaying volume reads after the pump is deactivated.
 
 === Output Profiles ===
+Output Profiles provide an abstraction layer between BrewTroller logic and users brewing systems. BrewTroller activates output profiles to perform specific operations. The user configures the output profile to activate whatever outputs are required to complete that operation. The following output profiles are supported:
+
+* Alarm: This will be replaced with a single output configuration in the near future
+* Fill HLT: Used to fill the HLT vessel with water
+* Fill Mash: used to fill the mash vessel with water
+* <Vessel> Heat: Used to heat the <Vessel> with Vessel Hysteresis setting
+* <Vessel> Idle: Used when a setpoint is active on the <Vessel> but <Vessel> Heat is not active. Useful for stirrers and recirculation.
+* <Vessel> PWM Active: Active if the <Vessel> PWM output percent is not zero.
+* Add Grain: Used during the Add Grain/Grain In step to add grain into the mash tun.
+* Strike Transfer: Not yet implemented... coming soon.
+* Sparge In: Transfers sparge liquor into the mash
+* Sparge Out: Transfers wort out of the mash and into the kettle
+* Boil Additions: Used when boil addition alarms are activated for use with automatically performing additions
+* Chill: 
+* Wort Out
+* Whirlpool
+* Drain
+* User 1
+* User 2
+* User 3
 
 === RS485 Outputs ===
 
