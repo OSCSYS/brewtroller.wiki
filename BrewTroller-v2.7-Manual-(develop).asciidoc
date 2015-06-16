@@ -150,8 +150,12 @@ Vessel Settings:
 * Hysteresis: This setting is used to control when the Vessel Heat output profile is enabled. This heat control is completely independent of the optional PWM logic controlled in the previously described settings. Hysteresis is used to avoid rapid switching between Vessel Heat and Vessel Idle output profiles. A value of 1.0 degree caused the Heat profile to be enabled if the current temperature is 1.0 degrees or more below the setpoint. The Heat profile will remain on until the setpoint is reached.
 * Volume Sensor: This indicates the analog input to be used for volume measurement, if any. 
 * Capacity: This indicates the maximum capacity of the vessel and is used to validate program recipe settings.
-* Dead space: 
-* Volume Calibration
+* Dead space: This represents the amount of liquid trapped in the volume and is included in the various recipe volume calculations.
+* Volume Calibration: This sub-menu allows creation of mappings between analog sensor values and specific volumes. BrewTroller will use the two closest calibration points to estimate volume in a vessel. When selecting an OPEN slot you will be prompted to input the volume currently in the vessel. After a series of readings the following options are presented:
+** Update (Old Value) to (New Value): This will update the calibration with the newly read analog value
+** Manual Entry: This will allow you to manually enter an analog value to map to the volume. 
+_Tip: Manually create a calibration at 0.0 Gal/l using a manual entry of one less than your lowest actual calibration. For example, if your lowest possible reading is 1.00 Gal with a value of 40, create a calibration of 0.00 Gal with a value of 39._
+** Delete: Deletes the calibration volume and value.
 * Clone Settings
 
 Bubbler Settings:
