@@ -137,10 +137,11 @@ Click the encoder for access to the following menu options:
 
 _Note: It is recommended to attach a single sensor to the bus and assign its function. Then add a second sensor and assign it's function. Repeat until all sensors have been detected and assigned. If multiple unassigned sensors are connected to the bus it will be more difficult to determine which sensor was found during a scan._
 
-=== Outputs ===
+=== Vessel Settings ===
 
+=== Output Profiles ===
 
-=== Volume/Capacity ===
+=== RS485 Outputs ===
 
 === Step Automation ===
 
