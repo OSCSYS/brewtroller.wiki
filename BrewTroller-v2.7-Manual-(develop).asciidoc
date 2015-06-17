@@ -313,7 +313,16 @@ The following options are available when configuring a trigger:
 This menu supports the use of RGBIO boards for manual control and display of output status. Each board supports 8 channels. Each channel includes an RGB LED supporting a full color palette representing the assigned output's state. Each channel also includes two switches used to force a channel's assigned output On or Off.
 
 ==== RGBIO Board ====
+Up to four boards can be added to a system. Each board supports 8 channels that are assigned to specific outputs. The following options are available on the RGBIO board menu:
 
+* Address: The I2C Slave address of the RGBIO board
+* Auto Assign: Displayed only if an address is not configured. This allows a board to be reset to it's default non-configured address, detected and manually added to the BrewTroller configuration
+* ID Mode: Causes the RGBIO board on the configured address to blink identifying itself
+* Assignments: Opens a menu showing the boards channels. Each channel assignment provides the following submenu items:
+** <Output>: The output name associated with this channel or 'No Assignment'
+** Recipe: The color recipe to be used for this channel
+** Delete: Deletes the channel assignment
+* Delete: Deletes the RGBIO board configuration
 
 ==== RGBIO Color Recipe ====
 Up to four color recipes can be created and associated with a channel. The color recipe is made up of four color values used to display one of four possible output states:
