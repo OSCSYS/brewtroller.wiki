@@ -225,6 +225,52 @@ Output Profiles provide an abstraction layer between BrewTroller logic and users
 === RS485 Outputs ===
 
 === Step Automation ===
+This menu includes options to automate actions in specific steps during program recipe execution. Settings used during the execution of specific steps are also configured here.
+
+==== Fill Sparge ====
+Determines if sparge volume is filled at the start of a program (Start) or after preheat (Refill). This default is now Refill which is a departure from previous logic.
+
+==== Start Fill ====
+Determines if Auto Fill logic should be activated on the start of Fill step. Default = Off.
+
+==== Exit Fill ====
+Determines if Fill Step should automatically exit once target volume has been reached. Default = Off
+
+==== Exit Preheat ====
+Determines if Preheat Step should automatically exit once target strike temperature has been reached. Default = Off.
+
+==== Strike Transfer ====
+Determines if strike is transferred automatically at the start of Add Grain step. Default = Off
+
+==== Exit Grain ====
+Determines if Add Grain step should automatically exit after a period of 1-255 minutes. This assumes you have something activated with the Add Grain output profile that is feeding grain into the mash tun. Default = Off
+
+==== Exit Mash ====
+Determines if the Mash Hold step should be skipped and program execution move directly to sparge. Default = Off
+
+==== Fly Sparge ====
+Determines if Auto Fly Sparge logic should be activated at the start of the sparge step.
+
+==== Sparge Hysteresis ====
+Limits sparge input volume based on sparge output volume (0.1 - 25.5 l/Gal). This replaces the old SPARGE_IN_PUMP_CONTROL compile option. Default = Off
+
+==== Min Sparge Volume ====
+This replaces the HLT_MIN_REFILL option. It is useful for HERMS users who need extra HLT volume than a recipe might call for to cover the HERMS coil. (0.0 - 6553.6 l/Gal) Default = 0.0
+
+==== Exit Sparge ====
+Determines if Sparge should exit and boil start once kettle volume is reached. Default = Off
+
+==== Boil Whirl ====
+Determines if Whirlpool (formerly BoilRecirc) profile should be activated during the specified last minutes of boil. This is useful to sanitize a chiller or pump used during chill/transfer. Default = Off
+
+==== Boil Adds ====
+Determines how many seconds the Boil Additions profile is active with each hop alarm. Default = 0
+
+==== Preboil Alarm ====
+Determines the temperature for the preboil alarm if enabled in the recipe. Default = 205F/96C
+
+==== Mash Specific Heat ====
+Defines the specific heat capacity of the mash tun to be used when calculating strike temperature if the strike is not heated directly in the mash. For example, a keggle might use a value of 3.564 based on the specific heat capacity of 304 stainless (0.120) times the empty weight of 29.7 lbs. This option was added because I wanted to remove the static "STRIKE_TEMP_OFFSET" compile option and thought we could step up the logic a notch. Strike temperature calculation at the start of preheat uses real-time temperature of the mash sensor along with this setting to determine how much the strike temperature needs to be offset. Setting this to 0 will not include this additional specific heat in strike calculations.
 
 === Triggers ===
 
