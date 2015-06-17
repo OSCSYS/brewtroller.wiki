@@ -310,6 +310,36 @@ The following options are available when configuring a trigger:
 * Release Hysteresis: Keeps the trigger active for a specified number of seconds after the trigger condition has cleared. This is useful to prevent a float switch from "bouncing" an output on/off repeatedly or to enforce a specific time delay after a setpoint has become active.
 
 === RGB Setup ===
+This menu supports the use of RGBIO boards for manual control and display of output status. Each board supports 8 channels. Each channel includes an RGB LED supporting a full color palette representing the assigned output's state. Each channel also includes two switches used to force a channel's assigned output On or Off.
+
+==== RGBIO Board ====
+
+
+==== RGBIO Color Recipe ====
+Up to four color recipes can be created and associated with a channel. The color recipe is made up of four color values used to display one of four possible output states:
+
+* Off: The output is forced off as both the Auto and Manual channel switches are off
+* Auto Off: The output is off because the Auto channel switch is on but no nothing is currently activating the output in the system logic
+* Auto On: The output is on because the Auto channel switch is on and the output is active due to system logic
+* On: The output is on because the Manual channel switch is on
+
+Colors are defined as 12-bit HEX values in the form 0x000 where the first digit after the x represents red, the second green and the third the blue value of the LED. Each digit supports 16 values between 0-9 and A-F where 0 is fully off and F is fully on.
+
+Color Recipe 1 has the following default values designed to represent heat outputs:
+
+* Off:      0xF00 (Red)
+* Auto Off: 0xFFF (White)
+* Auto On:  0xF40 (Orange)
+* On:       0x0F0 (Green)
+
+Color Recipe 2 has the following default values designed to represent pump and valve outputs:
+
+* Off:      0xF00 (Red)
+* Auto Off: 0xFFF (White)
+* Auto On:  0x00F (Blue)
+* On:       0x0F0 (Green)
+
+Color Recipes 3 and 4 have no default values.
 
 === Display ===
 This menu is used to adjust LCD brightness and contrast.
