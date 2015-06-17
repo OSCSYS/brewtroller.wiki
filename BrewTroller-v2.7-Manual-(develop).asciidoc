@@ -228,7 +228,19 @@ Output Profiles provide an abstraction layer between BrewTroller logic and users
 * User 2: Available on the Main menu and used for user defined functions
 * User 3: Available on the Main menu and used for user defined functions
 
+The Output Profile menu for each profile shows the outputs assigned to the profile by name in addition to the [Add Output] and [Test Profile] options. If you click on a menu item for an assigned output it is removed from the profile. Changes made to the profile are not recorded until you exit the Output Profile menu. You will be prompted if you want to save changes. If you choose not to save the changes, changes are lost.
+
 === RS485 Outputs ===
+This menu allows you to add RS485 devices using the MODBUS RTU protocol on systems with an RS485 port. Up to four boards can be added however the total output count including on-board outputs provided by the controller itself is limited to 32 outputs. This logic uses MODBUS RTU function code 15: 'Force Multiple Coils'.
+
+Each RS485 output board has the following menu options:
+
+* Address: The MODBUS slave address of the output board
+* Register: The register of the first coil on the MODBUS slave device
+* Count: The number of outputs or coils to be added on the MODBUS slave device
+* Auto-Assign: The RS485 relay board developed by OSCSYS includes support for dynamically changing the devices slave address. A non-configured or reset device boots with a default address. This menu option will look for a device on that address and automatically assign it a new address while configuring the board on the BrewTroller. This option is only available when the board address is not configured.
+* ID Mode: The OSCSYS developed RS485 relay board includes support to ID mode causing the status LED to flash and physically identify the board configured on a specific address. This menu option toggles the ID mode On or Off.
+* Delete: Removes the board configuration
 
 === Step Automation ===
 This menu includes options to automate actions in specific steps during program recipe execution. Settings used during the execution of specific steps are also configured here.
