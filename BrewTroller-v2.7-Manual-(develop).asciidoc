@@ -286,6 +286,29 @@ Determines the temperature for the preboil alarm if enabled in the recipe. Defau
 
 === Triggers ===
 
+==== E-Stop ====
+This allows you to enable or disable the E-Stop logic (if an E-Stop port is included on the target device).
+
+==== User-Defined Triggers ====
+The Trigger menu also provides access to ten user-defined triggers that will force specific outputs to be disabled. This logic was added to replace compile-time logic used to protect heating elements from dry-firing and mash tuns from overflowing during sparge. The trigger support however is not specific to any brew step allowing flexibility for users to configure output disable logic as needed.
+
+Triggers are displayed as follows:
+
+* Not Configured: The trigger has not been configured and is available for assignment
+* Input <Number>: A trigger is configured based on digital input <Number>
+* <Vessel> Volume: A trigger is configured based on <Vessel> volume
+* <Vessel> Delay: A trigger is configured based on <Vessel> setpoint transition from inactive to active
+
+The following options are available when configuring a trigger:
+
+* Type: Disabled, Digital Input, Volume or Setpoint Delay
+* Vessel/Input: The vessel (volume or setpoint delay) or index (digital input) the trigger should monitor
+* Threshold: For volume trigger, the volume above or below which the trigger is active
+* Active: Low if the trigger is active when the input is inactive or the volume is below the threshold. High if the trigger is active when the input is active or volume is greater than threshold. For Setpoint delay, High will cause the trigger to be active only when the setpoint has become active. A value of Low for Setpoint delay causes the trigger to be active except when the setpoint has changed.
+* Profile Filter: Allows you to filter the trigger so it is only active when the specified profiles are active. If no profiles are in the filter this setting is ignored. This is useful if an output should cutoff in one profile but other logic using the same output in another profile should ignore the trigger.
+* Disabled Outputs: Allows you to select what outputs this trigger should disable
+* Release Hysteresis: Keeps the trigger active for a specified number of seconds after the trigger condition has cleared. This is useful to prevent a float switch from "bouncing" an output on/off repeatedly or to enforce a specific time delay after a setpoint has become active.
+
 === RGB Setup ===
 
 === Display ===
