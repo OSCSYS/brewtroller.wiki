@@ -220,13 +220,13 @@ Output Profiles provide an abstraction layer between BrewTroller logic and users
 * Sparge In: Transfers sparge liquor into the mash
 * Sparge Out: Transfers wort out of the mash and into the kettle
 * Boil Additions: Used when boil addition alarms are activated for use with automatically performing additions
-* Chill: 
-* Wort Out
-* Whirlpool
-* Drain
-* User 1
-* User 2
-* User 3
+* Chill: Used in the Chill step to cool the boiled wort
+* Wort Out: Used to transfer wort from boil kettle to fermentation vessel
+* Whirlpool: Used to recirculate wort in boil kettle during Boil and Chill steps
+* Drain: Available on the Main menu and used to drain the system after clean
+* User 1: Available on the Main menu and used for user defined functions
+* User 2: Available on the Main menu and used for user defined functions
+* User 3: Available on the Main menu and used for user defined functions
 
 === RS485 Outputs ===
 
