@@ -127,6 +127,12 @@ This value is added to the total liquor volume in recipe logic to account for wo
 ==== Boil Loss ====
 This value is added to the preboil volume in recipe logic to account for wort that is left in the boil vessel and plumbing after transfer to fermentation vessel. This value will affect both mash efficiency and hop utilization as additional water will be added to liquor to compensate for this loss. As an alternative you can leave this value 0 and instead adjust your batch volume to compensate and scale your recipe for the larger batch volume. The quantity of hops used in a recipe is also likely to affect this value as the hop debris will displace some of this volume.
 
+==== Min Sparge Volume ====
+This replaces the HLT_MIN_REFILL option. It is useful for HERMS users who need extra HLT volume than a recipe might call for to cover the HERMS coil. (0.0 - 6553.6 l/Gal) Default = 0.0
+
+==== Mash Specific Heat ====
+Defines the specific heat capacity of the mash tun to be used when calculating strike temperature if the strike is not heated directly in the mash. For example, a keggle might use a value of 3.564 based on the specific heat capacity of 304 stainless (0.120) times the empty weight of 29.7 lbs. This option was added because I wanted to remove the static "STRIKE_TEMP_OFFSET" compile option and thought we could step up the logic a notch. Strike temperature calculation at the start of preheat uses real-time temperature of the mash sensor along with this setting to determine how much the strike temperature needs to be offset. Setting this to 0 will not include this additional specific heat in strike calculations.
+
 === Temperature Sensors ===
 This menu is used to assign specific temperature sensors to vessels/functions. Use the encoder to navigate between the available sensor functions:
 
@@ -254,9 +260,6 @@ Determines if Auto Fly Sparge logic should be activated at the start of the spar
 ==== Sparge Hysteresis ====
 Limits sparge input volume based on sparge output volume (0.1 - 25.5 l/Gal). This replaces the old SPARGE_IN_PUMP_CONTROL compile option. Default = Off
 
-==== Min Sparge Volume ====
-This replaces the HLT_MIN_REFILL option. It is useful for HERMS users who need extra HLT volume than a recipe might call for to cover the HERMS coil. (0.0 - 6553.6 l/Gal) Default = 0.0
-
 ==== Exit Sparge ====
 Determines if Sparge should exit and boil start once kettle volume is reached. Default = Off
 
@@ -268,9 +271,6 @@ Determines how many seconds the Boil Additions profile is active with each hop a
 
 ==== Preboil Alarm ====
 Determines the temperature for the preboil alarm if enabled in the recipe. Default = 205F/96C
-
-==== Mash Specific Heat ====
-Defines the specific heat capacity of the mash tun to be used when calculating strike temperature if the strike is not heated directly in the mash. For example, a keggle might use a value of 3.564 based on the specific heat capacity of 304 stainless (0.120) times the empty weight of 29.7 lbs. This option was added because I wanted to remove the static "STRIKE_TEMP_OFFSET" compile option and thought we could step up the logic a notch. Strike temperature calculation at the start of preheat uses real-time temperature of the mash sensor along with this setting to determine how much the strike temperature needs to be offset. Setting this to 0 will not include this additional specific heat in strike calculations.
 
 === Triggers ===
 
