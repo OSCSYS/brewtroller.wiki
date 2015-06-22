@@ -57,17 +57,14 @@ multiple sensor values together. You can optionally add the AUX1, AUX2
 and/or AUX3 temperature sensors to the mash average.
 
 == Uploading the Firmware ==
-=== Obtaining the Customized Arduino Integrated Development Environment (IDE) ===
-This branch of BrewTroller is designed to be used with a customized
-version of the Arduino 1.0.5-R2 development environment. The official
-Arduino IDE has been customized to support the ATMEGA1284P
-microcontroller used by BrewTroller/OpenTroller devices and also
-includes libraries not included with Arduino that BrewTroller requires.
+=== Obtaining the Arduino Integrated Development Environment (IDE) ===
+As of Arduino 1.6 and BrewTroller v2.7 Build 11 a customized Arduino is no longer required.
 
-The custom IDE is available for both Windows and Mac systems: 
+* Download Arduino official package.
+* Add third-party Board Manager URL in Arduino Preferences:
+  *  https://github.com/OSCSYS/boards/raw/master/package_OSCSYS_Boards_index.json
+* Select BrewTroller/OpenTroller from Boards menu.
 
-* https://github.com/OSCSYS/BTArduino-Win/archive/master.zip
-* https://github.com/OSCSYS/BTArduino-Mac/archive/master.zip
 
 === Upload Procedure ===
 * Make sure the target device is connected via USB to the system being used to upload the firmware.
