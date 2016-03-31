@@ -318,10 +318,10 @@ Up to four boards can be added to a system. Each board supports 8 channels that 
 
 * Address: The I2C Slave address of the RGBIO board
 * Auto Assign: Displayed only if an address is not configured. This allows a board to be reset to it's default non-configured address, detected and manually added to the BrewTroller configuration. Use the following process to auto-assign:
-  * Click and hold the RGBIO Board Reset button until the status LED turns off
-  * The RGBIO Board status LED will triple flash indicating the board is offline. Click the reset button to bring the RGBIO Board online using the default address. (This logic is required to prevent multiple boards from using the default address simultaneously during initial system setup.)
-  * Select the Auto-Address option on the board menu
-  * An address will be suggested for the board. Click OK to accept.
+** Click and hold the RGBIO Board Reset button until the status LED turns off
+** The RGBIO Board status LED will triple flash indicating the board is offline. Click the reset button to bring the RGBIO Board online using the default address. (This logic is required to prevent multiple boards from using the default address simultaneously during initial system setup.)
+** Select the Auto-Address option on the board menu
+** An address will be suggested for the board. Click OK to accept.
 * ID Mode: Causes the RGBIO board on the configured address to blink identifying itself
 * Assignments: Opens a menu showing the boards channels. Each channel assignment provides the following submenu items:
 ** <Output>: The output name associated with this channel or 'No Assignment'
