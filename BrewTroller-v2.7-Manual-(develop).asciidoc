@@ -236,10 +236,10 @@ Each RS485 output board has the following menu options:
 * Register: The register of the first coil on the MODBUS slave device
 * Count: The number of outputs or coils to be added on the MODBUS slave device
 * Auto-Assign: The RS485 relay board developed by OSCSYS includes support for dynamically changing the devices slave address. A non-configured or reset device boots with a default address. This menu option will look for a device on that address and automatically assign it a new address while configuring the board on the BrewTroller. This option is only available when the board address is not configured. Use the following process to auto-assign:
-  * Click and hold the RS485 Board Reset button until the status LED turns off
-  * The RS485 Board status LED will triple flash indicating the board is offline. Click the reset button to bring the RS485 Board online using the default address. (This logic is required to prevent multiple boards from using the default address simultaneously during initial system setup.)
-  * Select the Auto-Address option on the board menu
-  * An address will be suggested for the board. Click OK to accept.
+** Click and hold the RS485 Board Reset button until the status LED turns off
+** The RS485 Board status LED will triple flash indicating the board is offline. Click the reset button to bring the RS485 Board online using the default address. (This logic is required to prevent multiple boards from using the default address simultaneously during initial system setup.)
+** Select the Auto-Address option on the board menu
+** An address will be suggested for the board. Click OK to accept.
 * ID Mode: The OSCSYS developed RS485 relay board includes support to ID mode causing the status LED to flash and physically identify the board configured on a specific address. This menu option toggles the ID mode On or Off.
 * Delete: Removes the board configuration
 
